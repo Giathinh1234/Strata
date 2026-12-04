@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Strata",
+  "productName": "The Strats",
   "identifier": "ai.strata.desktop",
   "build": {
     "beforeBuildCommand": "node scripts/prepare-harness-bundle.mjs",
